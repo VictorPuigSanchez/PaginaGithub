@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+}
+
+/* MENÚ */
+
+nav{
+    background:#222;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+}
+
+.menu a:hover{
+    color:#00bfff;
+}
+
+/* SECCIONES */
+
+section{
+    padding:50px 20px;
+}
+
+.hero{
+    text-align:center;
+    background:white;
+}
+
+.login-container{
+    text-align:center;
+}
+
+.login-container input{
+    padding:10px;
+    margin:10px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    background:#0077ff;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#0056cc;
+}
+
+/* CARDS */
+
+.cards{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+/* ENLACES */
+
+.enlaces{
+    text-align:center;
+}
+
+.enlaces a{
+    display:inline-block;
+    margin:10px;
+    color:#0077ff;
+    text-decoration:none;
+}
+
+/* FORMULARIO */
+
+form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+textarea{
+    padding:12px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    .menu{
+        flex-direction:column;
+        margin-top:10px;
+        text-align:center;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}

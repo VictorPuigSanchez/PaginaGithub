@@ -2,10 +2,139 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="index.css">
-    <title>Proyecto P1-P2 Víctor Puig</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+    <!-- MENÚ -->
+    <header>
+        <nav>
+            <div class="logo">Mi Web</div>
+
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+        <h1>Bienvenido a mi página web</h1>
+
+        <h2 id="saludo"></h2>
+
+        <p>
+            Proyecto alojado en GitHub Pages.
+        </p>
+    </section>
+
+    <!-- LOGIN -->
+    <section class="login-container">
+
+        <h2>Login</h2>
+
+        <input
+            type="text"
+            id="usuario"
+            placeholder="Introduce tu usuario">
+
+        <button onclick="login()">
+            Login
+        </button>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+        <p id="estadoSesion">
+            No has iniciado sesión.
+        </p>
+
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+
+        <h2>Servicios</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Diseño Web</h3>
+                <p>Creación de páginas responsive.</p>
+            </div>
+
+            <div class="card">
+                <h3>Frontend</h3>
+                <p>HTML, CSS y JavaScript.</p>
+            </div>
+
+            <div class="card">
+                <h3>GitHub Pages</h3>
+                <p>Despliegue gratuito.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ENLACES EXTERNOS -->
+    <section class="enlaces">
+
+        <h2>Enlaces de interés</h2>
+
+        <a href="https://github.com" target="_blank">
+            GitHub
+        </a>
+
+        <a href="https://developer.mozilla.org" target="_blank">
+            MDN Web Docs
+        </a>
+
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+
+        <h2>Formulario de contacto</h2>
+
+        <form id="formulario">
+
+            <input
+                type="text"
+                placeholder="Nombre"
+                required>
+
+            <input
+                type="email"
+                placeholder="Correo electrónico"
+                required>
+
+            <textarea
+                placeholder="Mensaje"
+                rows="5"
+                required>
+            </textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Victor Puig Sánchez</p>
+    </footer>
+
+    <script src="js/app.js"></script>
 
 </body>
 </html>
